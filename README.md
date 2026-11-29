@@ -1,13 +1,12 @@
 # 🩸 Blood Cell Classifier
 
-An end-to-end Computer Vision & Deep Learning system for automated white blood cell classification from peripheral blood smears — built to assist hematopathologists in cytology differential workflows.
+An end-to-end Computer Vision & Deep Learning system for automated white blood cell classification from peripheral blood smears, built to assist hematopathologists in cytology differential workflows.
 
-Blood cancers such as Acute Lymphoblastic Leukemia (ALL), Chronic Lymphocytic Leukemia (CLL), CML, and AML are diagnosed by identifying abnormal leukocyte lineages and immature precursor cells under high-magnification microscopy. This project automates that cell-identification workflow using a fine-tuned EfficientNetB3 model and an interactive clinical web app — flagging cell-type patterns associated with these conditions to support (not replace) pathologist review.
+Blood cancers such as Acute Lymphoblastic Leukemia (ALL), Chronic Lymphocytic Leukemia (CLL), CML, and AML are diagnosed by identifying abnormal leukocyte lineages and immature precursor cells under high-magnification microscopy. This project automates that cell-identification workflow using a fine-tuned EfficientNetB3 model and an interactive clinical web app. It flags cell-type patterns associated with these conditions to support (not replace) pathologist review.
 
+## 📸 Live Classification Demo
 
-📸 Live Classification Demo
 ![Demo 1](assets/demo1.png)
-
 
 ## 🧬 Target Classes & Clinical Relevance
 
@@ -58,6 +57,7 @@ Evaluated on 870 independent holdout test samples:
 | Macro Avg F1-Score | 96.50% |
 
 **Per-class breakdown**:
+
 | Class | Precision | Recall | F1-Score |
 |---|---|---|---|
 | Platelet | 100% | 100% | 100% |
@@ -69,11 +69,11 @@ Evaluated on 870 independent holdout test samples:
 
 ## 💻 Web Application Features
 
-- **Autonomous Multi-View Isolation** — scans full field + left/right focal crops + center region to isolate the key diagnostic cell automatically
-- **Uncropped Natural Display** — shows specimens in native 370×370px proportions
-- **Calibrated Prediction Banner** — high-confidence matches (≥80%) shown in clinical green
-- **Real-Time Probability Chart** — Plotly horizontal distribution across all 6 classes
-- **Reference Tabs** — model convergence curves, confusion matrix, dataset specifications
+- **Autonomous Multi-View Isolation**: scans the full field, left/right focal crops and the center region to isolate the key diagnostic cell automatically
+- **Uncropped Natural Display**: shows specimens in native 370×370 px proportions
+- **Calibrated Prediction Banner**: high-confidence matches (≥80%) shown in clinical green
+- **Real-Time Probability Chart**: Plotly horizontal distribution across all 6 classes
+- **Reference Tabs**: model convergence curves, confusion matrix, dataset specifications
 
 ## 🛠️ Tech Stack
 
